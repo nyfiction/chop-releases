@@ -25,3 +25,15 @@ Chop is a sampler that makes its own samples, in minutes. Record (or drop in) on
 4. If Logic was open, quit it completely (Cmd-Q) and reopen it: Chop is under **AU Instruments > NY > Chop** on a Software Instrument track.
 
 The download includes **Chop - Getting Started.pdf**, a short illustrated guide.
+
+## Credits
+
+Chop was created by **Nir Yaniv**. It is built with:
+
+- **MakeASound** by **Eyal Amir**: the Audio Unit and the app, audio devices and MIDI.
+- **eacp** by **Eyal Amir**: the window, its drawing, menus and file dialogs.
+- **EA Data Structures**, **esimd**, **miro** and **resembed** by Eyal Amir, which MakeASound and eacp build on.
+- Nir Yaniv's libraries **SampleCore** (finding and measuring the notes), **SamplePlay** (playing the samples), **EffectsCore** (the effects and limiters), **AudioInputsMS** (recording and Auto Detect) and **PerKeyPressure** (per-key aftertouch).
+- **miniaudio** by David Reid, **Signalsmith Stretch** by Signalsmith Audio, and Apple's **AudioUnitSDK**.
+
+Their licences are in "Credits and Licenses.txt" in the download; **Chop > About Chop** shows the credits too.
