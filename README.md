@@ -26,6 +26,11 @@ Chop is a sampler that makes its own samples, in minutes. Record (or drop in) on
 
 The download includes **Chop - Getting Started.pdf**, a short illustrated guide.
 
+## Source code
+
+Chop is open source (MIT licence): its code is in https://github.com/nyfiction/NY, with the libraries it shares with
+the other NY audio apps.
+
 ## Credits
 
 Chop was created by **Nir Yaniv**. It is built with:
